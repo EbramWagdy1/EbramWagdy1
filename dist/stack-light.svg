@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="222" viewBox="0 0 1200 222" role="img" aria-label="Core Engineering Stack Architecture">
+<defs>
+  <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="100%" stop-color="#F1F5F9"/>
+  </linearGradient>
+  <style>
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; fill: #475569; }
+    .hdr-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #64748B; }
+    .layer-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; }
+    .item { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 13.5px; font-weight: 600; fill: #334155; }
+  </style>
+</defs>
+
+<rect x="0.75" y="0.75" width="1198.5" height="220.5" rx="16" fill="url(#sbg)" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="26" y="32" class="hdr">SYSTEM ARCHITECTURE // CORE STACK</text>
+<text x="1174" y="32" text-anchor="end" class="hdr-sub">FULL-STACK HARDWARE TO MOBILE</text>
+
+  <g>
+    <rect x="24" y="52" width="276" height="148" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="40" y="52" width="64" height="3" rx="1.5" fill="#4F46E5"/>
+    <text x="42" y="76" class="layer-hdr" fill="#4F46E5">L1 // MOBILE &amp; UI</text>
+    <circle cx="46" cy="98" r="2.5" fill="#4F46E5"/><text x="58" y="102" class="item">Flutter</text>
+    <circle cx="46" cy="125" r="2.5" fill="#4F46E5"/><text x="58" y="129" class="item">Dart</text>
+    <circle cx="46" cy="152" r="2.5" fill="#4F46E5"/><text x="58" y="156" class="item">Responsive UI/UX</text>
+    <circle cx="46" cy="179" r="2.5" fill="#4F46E5"/><text x="58" y="183" class="item">60fps Animations</text>
+  </g>
+  <g>
+    <rect x="318" y="52" width="276" height="148" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="334" y="52" width="64" height="3" rx="1.5" fill="#0284C7"/>
+    <text x="336" y="76" class="layer-hdr" fill="#0284C7">L2 // ARCHITECTURE</text>
+    <circle cx="340" cy="98" r="2.5" fill="#0284C7"/><text x="352" y="102" class="item">Clean Architecture</text>
+    <circle cx="340" cy="125" r="2.5" fill="#0284C7"/><text x="352" y="129" class="item">BLoC / Cubit</text>
+    <circle cx="340" cy="152" r="2.5" fill="#0284C7"/><text x="352" y="156" class="item">GetIt DI</text>
+    <circle cx="340" cy="179" r="2.5" fill="#0284C7"/><text x="352" y="183" class="item">Hive · SQLite</text>
+  </g>
+  <g>
+    <rect x="612" y="52" width="276" height="148" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="628" y="52" width="64" height="3" rx="1.5" fill="#D97706"/>
+    <text x="630" y="76" class="layer-hdr" fill="#D97706">L3 // SILICON &amp; IOT</text>
+    <circle cx="634" cy="98" r="2.5" fill="#D97706"/><text x="646" y="102" class="item">C / C++</text>
+    <circle cx="634" cy="125" r="2.5" fill="#D97706"/><text x="646" y="129" class="item">ESP32 · ESP-IDF</text>
+    <circle cx="634" cy="152" r="2.5" fill="#D97706"/><text x="646" y="156" class="item">Arduino · MQTT</text>
+    <circle cx="634" cy="179" r="2.5" fill="#D97706"/><text x="646" y="183" class="item">WiFi/RF · OTA</text>
+  </g>
+  <g>
+    <rect x="906" y="52" width="276" height="148" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="922" y="52" width="64" height="3" rx="1.5" fill="#059669"/>
+    <text x="924" y="76" class="layer-hdr" fill="#059669">L4 // CLOUD &amp; OPS</text>
+    <circle cx="928" cy="98" r="2.5" fill="#059669"/><text x="940" y="102" class="item">Firebase &amp; FCM</text>
+    <circle cx="928" cy="125" r="2.5" fill="#059669"/><text x="940" y="129" class="item">REST APIs</text>
+    <circle cx="928" cy="152" r="2.5" fill="#059669"/><text x="940" y="156" class="item">Git &amp; CI/CD</text>
+    <circle cx="928" cy="179" r="2.5" fill="#059669"/><text x="940" y="183" class="item">Agile / Jira</text>
+  </g>
+</svg>

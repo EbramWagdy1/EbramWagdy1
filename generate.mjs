@@ -33,35 +33,35 @@ export const MAX_TGTS = 14;
 
 const THEMES = {
   dark: {
-    bg1: "#0B1221",
-    bg2: "#050811",
+    bg1: "#0B1120",
+    bg2: "#060A14",
     border: "#1E293B",
-    headerBg: "#080E1A",
+    headerBg: "#090E1B",
     label: "#94A3B8",
-    eyebrow: "#38BDF8",
-    title: "#E2E8F0",
-    empty: "#111C31",
+    eyebrow: "#22D3EE",
+    title: "#F8FAFC",
+    empty: "#131D35",
     lo: "#0E4B6E",
     mid: "#0EA5E9",
     hi: "#22D3EE",
     flash: "#E0F2FE",
     bullet: "#22D3EE",
     blast: "#818CF8",
-    jetBody: "#38BDF8",
+    jetBody: "#22D3EE",
     jetStroke: "#0284C7",
     jetWing: "#818CF8",
-    cockpit: "#E0F2FE",
+    cockpit: "#F8FAFC",
     flame: "#F59E0B",
     star: "#64748B",
     trail: "#818CF8",
-    dotGrid: "#38BDF8",
-    dotOp: "0.05",
+    dotGrid: "#1E293B",
+    dotOp: "0.45",
   },
   light: {
     bg1: "#FFFFFF",
-    bg2: "#F8FAFC",
-    border: "#E2E8F0",
-    headerBg: "#F1F5F9",
+    bg2: "#F1F5F9",
+    border: "#CBD5E1",
+    headerBg: "#F8FAFC",
     label: "#475569",
     eyebrow: "#4F46E5",
     title: "#0F172A",
@@ -79,8 +79,8 @@ const THEMES = {
     flame: "#F59E0B",
     star: "#94A3B8",
     trail: "#6366F1",
-    dotGrid: "#4F46E5",
-    dotOp: "0.04",
+    dotGrid: "#E2E8F0",
+    dotOp: "0.55",
   },
 };
 
@@ -308,8 +308,8 @@ export function buildSvg(weeks, { dark = true, totalContributions = null, explic
     <stop offset="0%" stop-color="${theme.bg1}"/>
     <stop offset="100%" stop-color="${theme.bg2}"/>
   </radialGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="0.9" fill="${theme.dotGrid}" opacity="${theme.dotOp}"/>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="${theme.dotGrid}" stroke-width="0.6" opacity="${theme.dotOp}"/>
   </pattern>
   <clipPath id="cardClip">
     <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="12"/>
