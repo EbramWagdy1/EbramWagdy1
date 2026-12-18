@@ -1,117 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="356" viewBox="0 0 1000 356" role="img" aria-label="Ebram Wagdy Samy — Flutter Mobile Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Ebram Wagdy Samy - Flutter Mobile Developer Profile">
 <defs>
-  <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#090F1E"/>
-    <stop offset="100%" stop-color="#050914"/>
+  <linearGradient id="canvasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#060B16"/>
+    <stop offset="100%" stop-color="#0B1324"/>
   </linearGradient>
-  <linearGradient id="leftShowcase" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#0B1933"/>
-    <stop offset="100%" stop-color="#0E1E3F"/>
-  </linearGradient>
+
   <linearGradient id="flutterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
     <stop offset="0%" stop-color="#38BDF8"/>
     <stop offset="100%" stop-color="#818CF8"/>
   </linearGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#38BDF8" opacity="0.12"/>
+
+  <pattern id="archGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.6" opacity="0.5"/>
   </pattern>
+
   <clipPath id="outerClip">
-    <rect x="1" y="1" width="998" height="354" rx="16"/>
+    <rect x="1" y="1" width="1198" height="468" rx="18"/>
   </clipPath>
+
+  <clipPath id="avatarClip">
+    <circle cx="130" cy="158" r="56"/>
+  </clipPath>
+
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    .badge-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #38BDF8; }
-    .hero-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 36px; font-weight: 800; letter-spacing: -0.8px; fill: #F8FAFC; }
-    .hero-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: #94A3B8; }
-    .stat-num { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 24px; font-weight: 800; fill: #F8FAFC; }
-    .stat-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: #94A3B8; }
-    .pill-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
-    .ui-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; fill: #38BDF8; }
-    .ui-txt { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; font-weight: 600; fill: #E2E8F0; }
-    .ui-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; fill: #94A3B8; }
+    .mono-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; fill: #94A3B8; }
+    .status-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1px; fill: #10B981; }
+    .id-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #38BDF8; }
+    .handle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 800; fill: #F8FAFC; }
+    .sub-role { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #94A3B8; }
+    .node-title { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: #F8FAFC; }
+    .node-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #94A3B8; }
+    .bus-caption { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #94A3B8; }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #38BDF8; }
+    .hero-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -1px; fill: #F8FAFC; }
+    .hero-lead { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15.5px; font-weight: 500; fill: #94A3B8; }
+    .cap-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; }
+    .cap-head { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+    .cap-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 500; fill: #94A3B8; }
+    .footer-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: #94A3B8; }
   </style>
 </defs>
 
 <g clip-path="url(#outerClip)">
-  <!-- Main Canvas -->
-  <rect width="1000" height="356" fill="url(#cardBg)"/>
+  <rect width="1200" height="470" fill="url(#canvasGrad)"/>
+  <rect width="1200" height="470" fill="url(#archGrid)"/>
 
-  <!-- LEFT DARK FLUTTER SHOWCASE PANEL (No duplicate avatar!) -->
-  <rect x="0" y="0" width="346" height="356" fill="url(#leftShowcase)"/>
-  <rect x="0" y="0" width="346" height="356" fill="url(#dots)"/>
-  <circle cx="290" cy="40" r="120" fill="#38BDF8" opacity="0.1"/>
-  <circle cx="40" cy="320" r="110" fill="#818CF8" opacity="0.1"/>
+  <circle cx="170" cy="180" r="180" fill="#38BDF8" opacity="0.06"/>
+  <circle cx="1050" cy="110" r="200" fill="#818CF8" opacity="0.06"/>
 
-  <!-- Stylized Flutter Mobile App Wireframe -->
-  <rect x="78" y="34" width="190" height="288" rx="22" fill="#070E1C" stroke="#334155" stroke-width="2"/>
-  <rect x="143" y="44" width="60" height="5" rx="2.5" fill="#1E293B"/>
+  <!-- Top Studio Header -->
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#1E293B" stroke-width="1"/>
+  <text x="34" y="27" class="mono-hdr">EW // FLUTTER ARCHITECTURE STUDIO</text>
+  <text x="740" y="27" class="mono-hdr">ANDROID · IOS · CAIRO, EG</text>
 
-  <!-- App Header inside Phone -->
-  <rect x="94" y="64" width="158" height="44" rx="10" fill="#111F3A" stroke="#1E3A5F" stroke-width="1"/>
-  <circle cx="114" cy="86" r="10" fill="url(#flutterGrad)"/>
-  <path d="M 111 86 L 116 81 L 118 83 L 113 88 Z M 113 88 L 116 85 L 119 88 L 116 91 Z" fill="#FFFFFF"/>
-  <text x="132" y="83" class="ui-txt">Flutter Architecture</text>
-  <text x="132" y="96" class="ui-sub">Android · iOS · 60fps</text>
-
-  <!-- Reactive BLoC Card inside Phone -->
-  <rect x="94" y="120" width="158" height="62" rx="10" fill="#0F1C36" stroke="#1E293B" stroke-width="1"/>
-  <text x="106" y="138" class="ui-hdr">STATE STREAM</text>
-  <circle cx="234" cy="134" r="3.5" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <rect x="106" y="148" width="134" height="7" rx="3.5" fill="#1E293B"/>
-  <rect x="106" y="148" width="96" height="7" rx="3.5" fill="url(#flutterGrad)"/>
-  <text x="106" y="170" class="ui-sub">Clean Arch · BLoC · GetIt</text>
-
-  <!-- Mini Telemetry Sparkline inside Phone -->
-  <rect x="94" y="194" width="158" height="68" rx="10" fill="#0F1C36" stroke="#1E293B" stroke-width="1"/>
-  <text x="106" y="212" class="ui-hdr">FIREBASE + IOT</text>
-  <path d="M 106 244 Q 130 222, 152 236 T 198 226 T 240 230" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="240" cy="230" r="3.5" fill="#38BDF8"/>
-
-  <!-- Bottom Phone Nav Pills -->
-  <rect x="94" y="274" width="74" height="28" rx="8" fill="#16284A"/>
-  <text x="131" y="292" text-anchor="middle" class="ui-sub" fill="#38BDF8">DART 3.x</text>
-  <rect x="178" y="274" width="74" height="28" rx="8" fill="#16284A"/>
-  <text x="215" y="292" text-anchor="middle" class="ui-sub" fill="#818CF8">CLEAN UI</text>
-
-  <!-- RIGHT EDITORIAL CONTENT -->
-  <!-- Top Eyebrow & Location -->
-  <circle cx="388" cy="48" r="4" fill="#10B981">
+  <!-- Live Status Pill -->
+  <rect x="970" y="10" width="196" height="24" rx="12" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="987" cy="22" r="3.5" fill="#10B981">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="400" y="52" class="badge-txt">FLUTTER MOBILE DEVELOPER  ·  CAIRO, EGYPT</text>
+  <text x="999" y="25.5" class="status-txt">FLUTTER &amp; DART ENGINEER</text>
 
-  <!-- Display Name & Pitch -->
-  <text x="382" y="102" class="hero-name">Ebram Wagdy Samy</text>
-  <text x="382" y="133" class="hero-sub">Architecting production cross-platform mobile apps with Clean Architecture,</text>
-  <text x="382" y="155" class="hero-sub">BLoC state management, Firebase, and real-time IoT integrations.</text>
+  <!-- LEFT MODULE: Identity + Reactive State-to-UI Flow -->
+  <rect x="34" y="66" width="392" height="370" rx="14" fill="#0E172B" fill-opacity="0.92" stroke="#1E293B" stroke-width="1"/>
+  <path d="M 34 78 L 34 66 L 46 66 M 414 66 L 426 66 L 426 78 M 34 424 L 34 436 L 46 436 M 414 436 L 426 436 L 426 424" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="square"/>
+
+  <!-- Reticle Avatar -->
+  <circle cx="130" cy="158" r="64" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.75">
+    <animateTransform attributeName="transform" type="rotate" from="0 130 158" to="360 130 158" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="130" cy="158" r="59" fill="none" stroke="url(#flutterGrad)" stroke-width="2.2"/>
+  <image href="data:image/jpeg;base64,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" x="74" y="102" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+
+  <!-- Identity beside Reticle -->
+  <text x="214" y="128" class="id-tag">FLUTTER // DART</text>
+  <text x="214" y="155" class="handle">@EbramWagdy1</text>
+  <text x="214" y="179" class="sub-role">Mobile App Developer</text>
+  <text x="214" y="198" class="sub-role">Clean Arch · BLoC</text>
 
   <!-- Divider -->
-  <line x1="382" y1="180" x2="964" y2="180" stroke="#1E293B" stroke-width="1"/>
+  <line x1="54" y1="242" x2="406" y2="242" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- 3 High-Impact Stat Blocks -->
+  <!-- STATE / BLOC NODE -->
   <g>
-    <rect x="382" y="198" width="182" height="74" rx="10" fill="#162038" stroke="#1E293B" stroke-width="1"/>
-    <rect x="382" y="210" width="3.5" height="50" rx="1.75" fill="#38BDF8"/>
-    <text x="398" y="232" class="stat-num">5+ Apps</text>
-    <text x="398" y="254" class="stat-lbl">Flutter Production &amp; Training</text>
-
-    <rect x="580" y="198" width="182" height="74" rx="10" fill="#162038" stroke="#1E293B" stroke-width="1"/>
-    <rect x="580" y="210" width="3.5" height="50" rx="1.75" fill="#818CF8"/>
-    <text x="596" y="232" class="stat-num">30+ Screens</text>
-    <text x="596" y="254" class="stat-lbl">Responsive Cross-Platform UI</text>
-
-    <rect x="778" y="198" width="186" height="74" rx="10" fill="#162038" stroke="#1E293B" stroke-width="1"/>
-    <rect x="778" y="210" width="3.5" height="50" rx="1.75" fill="#10B981"/>
-    <text x="794" y="232" class="stat-num">Grade A+</text>
-    <text x="794" y="254" class="stat-lbl">GrowIQ Flutter Lead Project</text>
+    <rect x="54" y="272" width="116" height="88" rx="10" fill="#131F38" stroke="#334155" stroke-width="1"/>
+    <rect x="96" y="284" width="32" height="8" rx="2.5" fill="none" stroke="#818CF8" stroke-width="1.5"/>
+    <rect x="96" y="297" width="32" height="8" rx="2.5" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="154" cy="285" r="2.5" fill="#818CF8">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="112" y="328" text-anchor="middle" class="node-title">BLOC / DI</text>
+    <text x="112" y="345" text-anchor="middle" class="node-sub">Clean Arch</text>
   </g>
 
-  <!-- Tech Pill Row -->
-  <rect x="382" y="294" width="75.2" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="419.6" y="312" text-anchor="middle" class="pill-txt">Flutter</text><rect x="465.2" y="294" width="62.0" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="496.2" y="312" text-anchor="middle" class="pill-txt">Dart</text><rect x="535.2" y="294" width="158.8" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="614.6" y="312" text-anchor="middle" class="pill-txt">Clean Architecture</text><rect x="702.0" y="294" width="113.2" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="758.6" y="312" text-anchor="middle" class="pill-txt">BLoC / Cubit</text><rect x="823.2" y="294" width="82.8" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="864.6" y="312" text-anchor="middle" class="pill-txt">Firebase</text><rect x="914.0" y="294" width="90.4" height="28" rx="7" fill="#111C33" stroke="#1E293B" stroke-width="1"/><text x="959.2" y="312" text-anchor="middle" class="pill-txt">REST APIs</text>
+  <!-- FLUTTER DEVICE NODE -->
+  <g>
+    <rect x="290" y="272" width="116" height="88" rx="10" fill="#131F38" stroke="#334155" stroke-width="1"/>
+    <rect x="336" y="281" width="24" height="32" rx="4" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="343" y1="286" x2="353" y2="286" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="341" y="292" width="14" height="8" rx="1.5" fill="#38BDF8" opacity="0.35"/>
+    <circle cx="390" cy="285" r="2.5" fill="#10B981">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="348" y="328" text-anchor="middle" class="node-title">FLUTTER UI</text>
+    <text x="348" y="345" text-anchor="middle" class="node-sub">Android · iOS</text>
+  </g>
+
+  <!-- STATE -> UI STREAM TRACES -->
+  <path d="M 170 308 L 290 308" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M 170 326 L 204 326 L 216 334 L 290 334" fill="none" stroke="url(#flutterGrad)" stroke-width="1.8"/>
+
+  <circle r="3.5" fill="#38BDF8">
+    <animateMotion dur="2.3s" repeatCount="indefinite" path="M 170 326 L 204 326 L 216 334 L 290 334"/>
+  </circle>
+  <circle r="2.8" fill="#818CF8">
+    <animateMotion dur="3.0s" repeatCount="indefinite" path="M 290 308 L 170 308"/>
+  </circle>
+
+  <text x="230" y="396" text-anchor="middle" class="bus-caption">EVENT  ⇄  STATE  ⇄  60FPS UI</text>
+
+  <!-- RIGHT MODULE -->
+  <text x="456" y="92" class="eyebrow">00 // FLUTTER MOBILE DEVELOPER</text>
+  <text x="454" y="142" class="hero-name">Ebram Wagdy Samy</text>
+  <text x="456" y="175" class="hero-lead">Building scalable cross-platform Flutter apps with Clean Architecture, BLoC &amp; polished UX.</text>
+
+  <line x1="456" y1="202" x2="1162" y2="202" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- 2x2 Capability Matrix -->
+  <g>
+    <rect x="456" y="222" width="340" height="72" rx="10" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="456" y="236" width="3" height="44" rx="1.5" fill="#38BDF8"/>
+    <text x="472" y="243" class="cap-tag" fill="#38BDF8">[01] ARCHITECTURE</text>
+    <text x="472" y="263" class="cap-head">Clean Architecture &amp; DI</text>
+    <text x="472" y="281" class="cap-sub">Feature-First · BLoC / Cubit · GetIt · go_router</text>
+  </g>
+  <g>
+    <rect x="822" y="222" width="340" height="72" rx="10" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="822" y="236" width="3" height="44" rx="1.5" fill="#818CF8"/>
+    <text x="838" y="243" class="cap-tag" fill="#818CF8">[02] MOBILE UI/UX</text>
+    <text x="838" y="263" class="cap-head">Pixel-Perfect Cross-Platform</text>
+    <text x="838" y="281" class="cap-sub">Android · iOS · Custom Animations · Figma</text>
+  </g>
+  <g>
+    <rect x="456" y="308" width="340" height="72" rx="10" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="456" y="322" width="3" height="44" rx="1.5" fill="#10B981"/>
+    <text x="472" y="329" class="cap-tag" fill="#10B981">[03] DATA &amp; CLOUD</text>
+    <text x="472" y="349" class="cap-head">Real-Time &amp; Offline-First</text>
+    <text x="472" y="367" class="cap-sub">Firebase · REST APIs · Hive · SharedPreferences</text>
+  </g>
+  <g>
+    <rect x="822" y="308" width="340" height="72" rx="10" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="822" y="322" width="3" height="44" rx="1.5" fill="#F59E0B"/>
+    <text x="838" y="329" class="cap-tag" fill="#F59E0B">[04] IOT &amp; AI EDGE</text>
+    <text x="838" y="349" class="cap-head">Smart Connected Systems</text>
+    <text x="838" y="367" class="cap-sub">ESP32 Telemetry · MQTT · AI Agronomy · BLE/RF</text>
+  </g>
+
+  <!-- Bottom Contact Strip -->
+  <line x1="456" y1="398" x2="1162" y2="398" stroke="#1E293B" stroke-width="1"/>
+  <text x="456" y="424" class="footer-txt">ebramwagdy.online   ·   linkedin.com/in/ebramwagdy   ·   wagdyebram78@gmail.com</text>
 </g>
 
-<rect x="1" y="1" width="998" height="354" rx="16" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+<rect x="1" y="1" width="1198" height="468" rx="18" fill="none" stroke="#334155" stroke-width="1.2"/>
 </svg>

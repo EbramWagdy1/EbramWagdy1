@@ -2,9 +2,9 @@
 
 <a href="https://ebramwagdy.online" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v2-light.svg" />
-    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v2-dark.svg" alt="Ebram Wagdy Samy — Flutter Mobile Developer" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v3-light.svg" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/hero-v3-dark.svg" alt="Ebram Wagdy Samy — Flutter Mobile Developer" width="100%" />
   </picture>
 </a>
 

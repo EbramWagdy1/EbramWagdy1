@@ -1,20 +1,28 @@
+import base64
 from html import escape
 from pathlib import Path
 
+AVATAR_PATH = Path("avatar.png")
 DIST_DIR = Path("dist")
+
+
+def load_avatar_data_uri() -> str:
+    raw = AVATAR_PATH.read_bytes()
+    mime = "image/png" if raw.startswith(b"\x89PNG") else "image/jpeg"
+    b64 = base64.b64encode(raw).decode("ascii")
+    return f"data:{mime};base64,{b64}"
 
 
 def get_palette(dark: bool) -> dict[str, str]:
     if dark:
         return {
-            "bg1": "#090F1E",
-            "bg2": "#050914",
-            "surface": "#0F172A",
-            "surface_hi": "#162038",
-            "panel_left_1": "#0B1933",
-            "panel_left_2": "#0E1E3F",
+            "bg1": "#060B16",
+            "bg2": "#0B1324",
+            "surface": "#0E172B",
+            "surface_hi": "#131F38",
             "border": "#1E293B",
             "border_hi": "#334155",
+            "grid": "#1E293B",
             "ac1": "#38BDF8",   # Flutter Sky
             "ac2": "#818CF8",   # Indigo
             "ac3": "#10B981",   # Emerald
@@ -22,17 +30,18 @@ def get_palette(dark: bool) -> dict[str, str]:
             "title": "#F8FAFC",
             "text": "#E2E8F0",
             "muted": "#94A3B8",
+            "dim": "#64748B",
             "pill_bg": "#111C33",
+            "badge_bg": "#064E3B",
         }
     return {
         "bg1": "#FFFFFF",
         "bg2": "#F8FAFC",
         "surface": "#FFFFFF",
         "surface_hi": "#F1F5F9",
-        "panel_left_1": "#0B1528",  # High-contrast deep Flutter navy left showcase even in light mode
-        "panel_left_2": "#122447",
         "border": "#CBD5E1",
         "border_hi": "#94A3B8",
+        "grid": "#E2E8F0",
         "ac1": "#0284C7",   # Deep Flutter Sky
         "ac2": "#4F46E5",   # Deep Indigo
         "ac3": "#059669",   # Emerald
@@ -40,139 +49,180 @@ def get_palette(dark: bool) -> dict[str, str]:
         "title": "#0F172A",
         "text": "#1E293B",
         "muted": "#475569",
+        "dim": "#64748B",
         "pill_bg": "#EFF6FF",
+        "badge_bg": "#D1FAE5",
     }
 
 
-def build_hero_svg(dark: bool) -> str:
-    p = get_palette(dark)
-    pills = ["Flutter", "Dart", "Clean Architecture", "BLoC / Cubit", "Firebase", "REST APIs"]
-    pill_svg = []
-    px = 382
-    for label in pills:
-        pw = max(62, len(label) * 7.6 + 22)
-        pill_svg.append(
-            f'<rect x="{px}" y="294" width="{pw:.1f}" height="28" rx="7" fill="{p["pill_bg"]}" stroke="{p["border"]}" stroke-width="1"/>'
-            f'<text x="{px + pw/2:.1f}" y="312" text-anchor="middle" class="pill-txt">{escape(label)}</text>'
-        )
-        px += pw + 8
+def corner_ticks(x: int, y: int, w: int, h: int, color: str, size: int = 10) -> str:
+    x2, y2 = x + w, y + h
+    return (
+        f'<path d="M {x} {y + size} L {x} {y} L {x + size} {y} '
+        f'M {x2 - size} {y} L {x2} {y} L {x2} {y + size} '
+        f'M {x} {y2 - size} L {x} {y2} L {x + size} {y2} '
+        f'M {x2 - size} {y2} L {x2} {y2} L {x2} {y2 - size}" '
+        f'fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="square"/>'
+    )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="356" viewBox="0 0 1000 356" role="img" aria-label="Ebram Wagdy Samy — Flutter Mobile Developer">
+
+def build_hero_svg(dark: bool, avatar_uri: str) -> str:
+    p = get_palette(dark)
+    capabilities = [
+        ("01", "ARCHITECTURE", "Clean Architecture & DI", "Feature-First · BLoC / Cubit · GetIt · go_router", p["ac1"], 456, 222),
+        ("02", "MOBILE UI/UX", "Pixel-Perfect Cross-Platform", "Android · iOS · Custom Animations · Figma", p["ac2"], 822, 222),
+        ("03", "DATA & CLOUD", "Real-Time & Offline-First", "Firebase · REST APIs · Hive · SharedPreferences", p["ac3"], 456, 308),
+        ("04", "IOT & AI EDGE", "Smart Connected Systems", "ESP32 Telemetry · MQTT · AI Agronomy · BLE/RF", p["ac4"], 822, 308),
+    ]
+
+    cap_svg = []
+    for num, tag, head, sub, accent, cx, cy in capabilities:
+        cap_svg.append(
+            f"""  <g>
+    <rect x="{cx}" y="{cy}" width="340" height="72" rx="10" fill="{p['surface_hi']}" stroke="{p['border']}" stroke-width="1"/>
+    <rect x="{cx}" y="{cy + 14}" width="3" height="44" rx="1.5" fill="{accent}"/>
+    <text x="{cx + 16}" y="{cy + 21}" class="cap-tag" fill="{accent}">[{num}] {escape(tag)}</text>
+    <text x="{cx + 16}" y="{cy + 41}" class="cap-head">{escape(head)}</text>
+    <text x="{cx + 16}" y="{cy + 59}" class="cap-sub">{escape(sub)}</text>
+  </g>"""
+        )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Ebram Wagdy Samy - Flutter Mobile Developer Profile">
 <defs>
-  <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+  <linearGradient id="canvasGrad" x1="0%" y1="0%" x2="100%" y2="100%">
     <stop offset="0%" stop-color="{p['bg1']}"/>
     <stop offset="100%" stop-color="{p['bg2']}"/>
   </linearGradient>
-  <linearGradient id="leftShowcase" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="{p['panel_left_1']}"/>
-    <stop offset="100%" stop-color="{p['panel_left_2']}"/>
-  </linearGradient>
+
   <linearGradient id="flutterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#38BDF8"/>
-    <stop offset="100%" stop-color="#818CF8"/>
+    <stop offset="0%" stop-color="{p['ac1']}"/>
+    <stop offset="100%" stop-color="{p['ac2']}"/>
   </linearGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#38BDF8" opacity="0.12"/>
+
+  <pattern id="archGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="{p['grid']}" stroke-width="0.6" opacity="0.5"/>
   </pattern>
+
   <clipPath id="outerClip">
-    <rect x="1" y="1" width="998" height="354" rx="16"/>
+    <rect x="1" y="1" width="1198" height="468" rx="18"/>
   </clipPath>
+
+  <clipPath id="avatarClip">
+    <circle cx="130" cy="158" r="56"/>
+  </clipPath>
+
   <style>
-    .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }}
-    .mono {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
-    .badge-txt {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: {p['ac1']}; }}
-    .hero-name {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 36px; font-weight: 800; letter-spacing: -0.8px; fill: {p['title']}; }}
-    .hero-sub {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15px; font-weight: 500; fill: {p['muted']}; }}
-    .stat-num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 24px; font-weight: 800; fill: {p['title']}; }}
-    .stat-lbl {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 600; fill: {p['muted']}; }}
-    .pill-txt {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: {p['text']}; }}
-    .ui-hdr {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; fill: #38BDF8; }}
-    .ui-txt {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11px; font-weight: 600; fill: #E2E8F0; }}
-    .ui-sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; fill: #94A3B8; }}
+    .mono-hdr {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 1.8px; fill: {p['muted']}; }}
+    .status-txt {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1px; fill: {p['ac3']}; }}
+    .id-tag {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: {p['ac1']}; }}
+    .handle {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 18px; font-weight: 800; fill: {p['title']}; }}
+    .sub-role {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: {p['muted']}; }}
+    .node-title {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1px; fill: {p['title']}; }}
+    .node-sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: {p['muted']}; }}
+    .bus-caption {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: {p['muted']}; }}
+    .eyebrow {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: {p['ac1']}; }}
+    .hero-name {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -1px; fill: {p['title']}; }}
+    .hero-lead {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15.5px; font-weight: 500; fill: {p['muted']}; }}
+    .cap-tag {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; }}
+    .cap-head {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14.5px; font-weight: 700; fill: {p['title']}; }}
+    .cap-sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 500; fill: {p['muted']}; }}
+    .footer-txt {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 600; fill: {p['muted']}; }}
   </style>
 </defs>
 
 <g clip-path="url(#outerClip)">
-  <!-- Main Canvas -->
-  <rect width="1000" height="356" fill="url(#cardBg)"/>
+  <rect width="1200" height="470" fill="url(#canvasGrad)"/>
+  <rect width="1200" height="470" fill="url(#archGrid)"/>
 
-  <!-- LEFT DARK FLUTTER SHOWCASE PANEL (No duplicate avatar!) -->
-  <rect x="0" y="0" width="346" height="356" fill="url(#leftShowcase)"/>
-  <rect x="0" y="0" width="346" height="356" fill="url(#dots)"/>
-  <circle cx="290" cy="40" r="120" fill="#38BDF8" opacity="0.1"/>
-  <circle cx="40" cy="320" r="110" fill="#818CF8" opacity="0.1"/>
+  <circle cx="170" cy="180" r="180" fill="{p['ac1']}" opacity="0.06"/>
+  <circle cx="1050" cy="110" r="200" fill="{p['ac2']}" opacity="0.06"/>
 
-  <!-- Stylized Flutter Mobile App Wireframe -->
-  <rect x="78" y="34" width="190" height="288" rx="22" fill="#070E1C" stroke="#334155" stroke-width="2"/>
-  <rect x="143" y="44" width="60" height="5" rx="2.5" fill="#1E293B"/>
+  <!-- Top Studio Header -->
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="{p['border']}" stroke-width="1"/>
+  <text x="34" y="27" class="mono-hdr">EW // FLUTTER ARCHITECTURE STUDIO</text>
+  <text x="740" y="27" class="mono-hdr">ANDROID · IOS · CAIRO, EG</text>
 
-  <!-- App Header inside Phone -->
-  <rect x="94" y="64" width="158" height="44" rx="10" fill="#111F3A" stroke="#1E3A5F" stroke-width="1"/>
-  <circle cx="114" cy="86" r="10" fill="url(#flutterGrad)"/>
-  <path d="M 111 86 L 116 81 L 118 83 L 113 88 Z M 113 88 L 116 85 L 119 88 L 116 91 Z" fill="#FFFFFF"/>
-  <text x="132" y="83" class="ui-txt">Flutter Architecture</text>
-  <text x="132" y="96" class="ui-sub">Android · iOS · 60fps</text>
-
-  <!-- Reactive BLoC Card inside Phone -->
-  <rect x="94" y="120" width="158" height="62" rx="10" fill="#0F1C36" stroke="#1E293B" stroke-width="1"/>
-  <text x="106" y="138" class="ui-hdr">STATE STREAM</text>
-  <circle cx="234" cy="134" r="3.5" fill="#10B981">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
-  </circle>
-  <rect x="106" y="148" width="134" height="7" rx="3.5" fill="#1E293B"/>
-  <rect x="106" y="148" width="96" height="7" rx="3.5" fill="url(#flutterGrad)"/>
-  <text x="106" y="170" class="ui-sub">Clean Arch · BLoC · GetIt</text>
-
-  <!-- Mini Telemetry Sparkline inside Phone -->
-  <rect x="94" y="194" width="158" height="68" rx="10" fill="#0F1C36" stroke="#1E293B" stroke-width="1"/>
-  <text x="106" y="212" class="ui-hdr">FIREBASE + IOT</text>
-  <path d="M 106 244 Q 130 222, 152 236 T 198 226 T 240 230" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="240" cy="230" r="3.5" fill="#38BDF8"/>
-
-  <!-- Bottom Phone Nav Pills -->
-  <rect x="94" y="274" width="74" height="28" rx="8" fill="#16284A"/>
-  <text x="131" y="292" text-anchor="middle" class="ui-sub" fill="#38BDF8">DART 3.x</text>
-  <rect x="178" y="274" width="74" height="28" rx="8" fill="#16284A"/>
-  <text x="215" y="292" text-anchor="middle" class="ui-sub" fill="#818CF8">CLEAN UI</text>
-
-  <!-- RIGHT EDITORIAL CONTENT -->
-  <!-- Top Eyebrow & Location -->
-  <circle cx="388" cy="48" r="4" fill="{p['ac3']}">
+  <!-- Live Status Pill -->
+  <rect x="970" y="10" width="196" height="24" rx="12" fill="{p['badge_bg']}" fill-opacity="0.45" stroke="{p['ac3']}" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="987" cy="22" r="3.5" fill="{p['ac3']}">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <text x="400" y="52" class="badge-txt">FLUTTER MOBILE DEVELOPER  ·  CAIRO, EGYPT</text>
+  <text x="999" y="25.5" class="status-txt">FLUTTER &amp; DART ENGINEER</text>
 
-  <!-- Display Name & Pitch -->
-  <text x="382" y="102" class="hero-name">Ebram Wagdy Samy</text>
-  <text x="382" y="133" class="hero-sub">Architecting production cross-platform mobile apps with Clean Architecture,</text>
-  <text x="382" y="155" class="hero-sub">BLoC state management, Firebase, and real-time IoT integrations.</text>
+  <!-- LEFT MODULE: Identity + Reactive State-to-UI Flow -->
+  <rect x="34" y="66" width="392" height="370" rx="14" fill="{p['surface']}" fill-opacity="0.92" stroke="{p['border']}" stroke-width="1"/>
+  {corner_ticks(34, 66, 392, 370, p['ac1'], 12)}
+
+  <!-- Reticle Avatar -->
+  <circle cx="130" cy="158" r="64" fill="none" stroke="{p['ac1']}" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.75">
+    <animateTransform attributeName="transform" type="rotate" from="0 130 158" to="360 130 158" dur="28s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="130" cy="158" r="59" fill="none" stroke="url(#flutterGrad)" stroke-width="2.2"/>
+  <image href="{avatar_uri}" x="74" y="102" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>
+
+  <!-- Identity beside Reticle -->
+  <text x="214" y="128" class="id-tag">FLUTTER // DART</text>
+  <text x="214" y="155" class="handle">@EbramWagdy1</text>
+  <text x="214" y="179" class="sub-role">Mobile App Developer</text>
+  <text x="214" y="198" class="sub-role">Clean Arch · BLoC</text>
 
   <!-- Divider -->
-  <line x1="382" y1="180" x2="964" y2="180" stroke="{p['border']}" stroke-width="1"/>
+  <line x1="54" y1="242" x2="406" y2="242" stroke="{p['border']}" stroke-width="1"/>
 
-  <!-- 3 High-Impact Stat Blocks -->
+  <!-- STATE / BLOC NODE -->
   <g>
-    <rect x="382" y="198" width="182" height="74" rx="10" fill="{p['surface_hi']}" stroke="{p['border']}" stroke-width="1"/>
-    <rect x="382" y="210" width="3.5" height="50" rx="1.75" fill="{p['ac1']}"/>
-    <text x="398" y="232" class="stat-num">5+ Apps</text>
-    <text x="398" y="254" class="stat-lbl">Flutter Production &amp; Training</text>
-
-    <rect x="580" y="198" width="182" height="74" rx="10" fill="{p['surface_hi']}" stroke="{p['border']}" stroke-width="1"/>
-    <rect x="580" y="210" width="3.5" height="50" rx="1.75" fill="{p['ac2']}"/>
-    <text x="596" y="232" class="stat-num">30+ Screens</text>
-    <text x="596" y="254" class="stat-lbl">Responsive Cross-Platform UI</text>
-
-    <rect x="778" y="198" width="186" height="74" rx="10" fill="{p['surface_hi']}" stroke="{p['border']}" stroke-width="1"/>
-    <rect x="778" y="210" width="3.5" height="50" rx="1.75" fill="{p['ac3']}"/>
-    <text x="794" y="232" class="stat-num">Grade A+</text>
-    <text x="794" y="254" class="stat-lbl">GrowIQ Flutter Lead Project</text>
+    <rect x="54" y="272" width="116" height="88" rx="10" fill="{p['surface_hi']}" stroke="{p['border_hi']}" stroke-width="1"/>
+    <rect x="96" y="284" width="32" height="8" rx="2.5" fill="none" stroke="{p['ac2']}" stroke-width="1.5"/>
+    <rect x="96" y="297" width="32" height="8" rx="2.5" fill="none" stroke="{p['ac1']}" stroke-width="1.5"/>
+    <circle cx="154" cy="285" r="2.5" fill="{p['ac2']}">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="112" y="328" text-anchor="middle" class="node-title">BLOC / DI</text>
+    <text x="112" y="345" text-anchor="middle" class="node-sub">Clean Arch</text>
   </g>
 
-  <!-- Tech Pill Row -->
-  {"".join(pill_svg)}
+  <!-- FLUTTER DEVICE NODE -->
+  <g>
+    <rect x="290" y="272" width="116" height="88" rx="10" fill="{p['surface_hi']}" stroke="{p['border_hi']}" stroke-width="1"/>
+    <rect x="336" y="281" width="24" height="32" rx="4" fill="none" stroke="{p['ac1']}" stroke-width="1.5"/>
+    <line x1="343" y1="286" x2="353" y2="286" stroke="{p['ac1']}" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="341" y="292" width="14" height="8" rx="1.5" fill="{p['ac1']}" opacity="0.35"/>
+    <circle cx="390" cy="285" r="2.5" fill="{p['ac3']}">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="348" y="328" text-anchor="middle" class="node-title">FLUTTER UI</text>
+    <text x="348" y="345" text-anchor="middle" class="node-sub">Android · iOS</text>
+  </g>
+
+  <!-- STATE -> UI STREAM TRACES -->
+  <path d="M 170 308 L 290 308" fill="none" stroke="{p['border_hi']}" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M 170 326 L 204 326 L 216 334 L 290 334" fill="none" stroke="url(#flutterGrad)" stroke-width="1.8"/>
+
+  <circle r="3.5" fill="{p['ac1']}">
+    <animateMotion dur="2.3s" repeatCount="indefinite" path="M 170 326 L 204 326 L 216 334 L 290 334"/>
+  </circle>
+  <circle r="2.8" fill="{p['ac2']}">
+    <animateMotion dur="3.0s" repeatCount="indefinite" path="M 290 308 L 170 308"/>
+  </circle>
+
+  <text x="230" y="396" text-anchor="middle" class="bus-caption">EVENT  ⇄  STATE  ⇄  60FPS UI</text>
+
+  <!-- RIGHT MODULE -->
+  <text x="456" y="92" class="eyebrow">00 // FLUTTER MOBILE DEVELOPER</text>
+  <text x="454" y="142" class="hero-name">Ebram Wagdy Samy</text>
+  <text x="456" y="175" class="hero-lead">Building scalable cross-platform Flutter apps with Clean Architecture, BLoC &amp; polished UX.</text>
+
+  <line x1="456" y1="202" x2="1162" y2="202" stroke="{p['border']}" stroke-width="1"/>
+
+  <!-- 2x2 Capability Matrix -->
+{chr(10).join(cap_svg)}
+
+  <!-- Bottom Contact Strip -->
+  <line x1="456" y1="398" x2="1162" y2="398" stroke="{p['border']}" stroke-width="1"/>
+  <text x="456" y="424" class="footer-txt">ebramwagdy.online   ·   linkedin.com/in/ebramwagdy   ·   wagdyebram78@gmail.com</text>
 </g>
 
-<rect x="1" y="1" width="998" height="354" rx="16" fill="none" stroke="{p['border']}" stroke-width="1.2"/>
+<rect x="1" y="1" width="1198" height="468" rx="18" fill="none" stroke="{p['border_hi']}" stroke-width="1.2"/>
 </svg>
 """
 
@@ -349,12 +399,13 @@ def build_action_button(dark: bool, label: str, icon_type: str, accent_key: str)
 
 def main() -> None:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
+    avatar_uri = load_avatar_data_uri()
 
-    # Hero v2 (cache-busted) + legacy dark/light.svg
-    dark_hero = build_hero_svg(True)
-    light_hero = build_hero_svg(False)
-    (DIST_DIR / "hero-v2-dark.svg").write_text(dark_hero, encoding="utf-8")
-    (DIST_DIR / "hero-v2-light.svg").write_text(light_hero, encoding="utf-8")
+    # Hero v3 (restored architectural Flutter studio style + cache-busted) + dark/light.svg
+    dark_hero = build_hero_svg(True, avatar_uri)
+    light_hero = build_hero_svg(False, avatar_uri)
+    (DIST_DIR / "hero-v3-dark.svg").write_text(dark_hero, encoding="utf-8")
+    (DIST_DIR / "hero-v3-light.svg").write_text(light_hero, encoding="utf-8")
     Path("dark.svg").write_text(dark_hero, encoding="utf-8")
     Path("light.svg").write_text(light_hero, encoding="utf-8")
 
@@ -378,7 +429,7 @@ def main() -> None:
         (DIST_DIR / f"btn-{slug}-v2-dark.svg").write_text(build_action_button(True, label, icon_type, accent_key), encoding="utf-8")
         (DIST_DIR / f"btn-{slug}-v2-light.svg").write_text(build_action_button(False, label, icon_type, accent_key), encoding="utf-8")
 
-    print("Generated all v2 high-contrast Flutter SVGs successfully.")
+    print("Generated hero-v3 and all v2 SVGs successfully.")
 
 
 if __name__ == "__main__":
