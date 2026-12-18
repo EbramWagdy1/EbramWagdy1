@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Flutter and Software Engineering Experience">
+<defs>
+  <linearGradient id="ebg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#090F1E"/>
+    <stop offset="100%" stop-color="#050914"/>
+  </linearGradient>
+  <style>
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; fill: #94A3B8; }
+    .hdr-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 600; fill: #38BDF8; }
+    .org { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 800; }
+    .period { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 10.5px; font-weight: 500; fill: #94A3B8; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+    .impact { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 11.5px; font-weight: 500; fill: #E2E8F0; }
+  </style>
+</defs>
+
+<rect x="0.75" y="0.75" width="998.5" height="168.5" rx="14" fill="url(#ebg)" stroke="#1E293B" stroke-width="1.2"/>
+<text x="22" y="29" class="hdr">EXPERIENCE TIMELINE</text>
+<text x="978" y="29" text-anchor="end" class="hdr-sub">ebramwagdy.online</text>
+
+  <g>
+    <rect x="20" y="46" width="228" height="106" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+    <rect x="34" y="46" width="48" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="34" y="70" class="org" fill="#38BDF8">DEPI</text>
+    <text x="234" y="70" text-anchor="end" class="period">Jul 2026 – Present</text>
+    <text x="34" y="97" class="role">Flutter Developer Intern</text>
+    <text x="34" y="122" class="impact">Clean Arch · BLoC · Firebase</text>
+  </g>
+  <g>
+    <rect x="264" y="46" width="228" height="106" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+    <rect x="278" y="46" width="48" height="3" rx="1.5" fill="#818CF8"/>
+    <text x="278" y="70" class="org" fill="#818CF8">Simplife EG</text>
+    <text x="478" y="70" text-anchor="end" class="period">Jul 2025 – Aug 2026</text>
+    <text x="278" y="97" class="role">Flutter Developer Trainee</text>
+    <text x="278" y="122" class="impact">5+ Apps · 30+ Screens · -30% Load</text>
+  </g>
+  <g>
+    <rect x="508" y="46" width="228" height="106" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+    <rect x="522" y="46" width="48" height="3" rx="1.5" fill="#10B981"/>
+    <text x="522" y="70" class="org" fill="#10B981">iCareer</text>
+    <text x="722" y="70" text-anchor="end" class="period">Aug 2026</text>
+    <text x="522" y="97" class="role">Software Engineer Intern</text>
+    <text x="522" y="122" class="impact">Agile/Jira · RCA · PR Reviews</text>
+  </g>
+  <g>
+    <rect x="752" y="46" width="228" height="106" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+    <rect x="766" y="46" width="48" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="766" y="70" class="org" fill="#F59E0B">Pharoxon</text>
+    <text x="966" y="70" text-anchor="end" class="period">Aug 2024 – May 2025</text>
+    <text x="766" y="97" class="role">Software Developer</text>
+    <text x="766" y="122" class="impact">IoT Firmware · Alexa/Google · +25% RF</text>
+  </g>
+</svg>

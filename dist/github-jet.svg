@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-label="GitHub Commit Velocity and Contribution Matrix">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216" role="img" aria-label="GitHub Commit Velocity and Engineering Telemetry">
 <defs>
   <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#060B16"/>
-    <stop offset="100%" stop-color="#0B1324"/>
+    <stop offset="0%" stop-color="#090F1E"/>
+    <stop offset="100%" stop-color="#050914"/>
   </linearGradient>
   <linearGradient id="velLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#818CF8"/>
@@ -12,307 +12,53 @@
     <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
     <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
   </linearGradient>
-  <pattern id="archGrid" width="30" height="30" patternUnits="userSpaceOnUse">
-    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1E293B" stroke-width="0.6" opacity="0.45"/>
-  </pattern>
   <clipPath id="cardClip">
-    <rect x="0.75" y="0.75" width="1198.5" height="274.5" rx="16"/>
+    <rect x="0.75" y="0.75" width="998.5" height="214.5" rx="14"/>
   </clipPath>
 </defs>
 
 <g clip-path="url(#cardClip)">
-  <rect width="1200" height="276" fill="url(#bgGrad)"/>
-  <rect width="1200" height="276" fill="url(#archGrid)"/>
-
-  <!-- Top Telemetry Header -->
-  <line x1="0" y1="42" x2="1200" y2="42" stroke="#1E293B" stroke-width="1"/>
-  <text x="28" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#94A3B8">GITHUB ACTIVITY // COMMIT VELOCITY &amp; MATRIX</text>
-  <text x="1172" y="26" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#38BDF8">LAST 34 WEEKS  ·  136 ACTIVE DAYS  ·  29 PEAK / WK</text>
+  <rect width="1000" height="216" fill="url(#bgGrad)"/>
+  <text x="22" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#94A3B8">ENGINEERING TELEMETRY</text>
+  <text x="978" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#38BDF8">136 ACTIVE DAYS  ·  29 PEAK / WK</text>
 
   
-  <!-- Velocity Panel -->
-  <rect x="28" y="62" width="396" height="188" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
-  <text x="48" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">WEEKLY VELOCITY</text>
-  <text x="404" y="84" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#94A3B8">AVG 12.0 / WK</text>
+  <rect x="20" y="48" width="548" height="150" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+  <text x="38" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">34-WEEK COMMIT VELOCITY</text>
+  <text x="550" y="70" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">Avg 12.0 / wk</text>
 
-  <!-- Subtle Horizontal Guides -->
-  <line x1="48" y1="104" x2="404" y2="104" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
-  <line x1="48" y1="167.31" x2="404" y2="167.31" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4" opacity="0.6"/>
-  <line x1="48" y1="212" x2="404" y2="212" stroke="#1E293B" stroke-width="1"/>
+  <line x1="38" y1="88" x2="550" y2="88" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="38" y1="137.24" x2="550" y2="137.24" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"/>
+  <line x1="38" y1="172" x2="550" y2="172" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Area & Curve -->
-  <path d="M 48 163.59 Q 48 163.59, 53.39 187.79 Q 58.79 212, 64.18 208.28 Q 69.58 204.55, 74.97 200.83 Q 80.36 197.1, 85.76 197.1 Q 91.15 197.1, 96.55 200.83 Q 101.94 204.55, 107.33 208.28 Q 112.73 212, 118.12 212 Q 123.52 212, 128.91 212 Q 134.3 212, 139.7 212 Q 145.09 212, 150.48 204.55 Q 155.88 197.1, 161.27 200.83 Q 166.67 204.55, 172.06 208.28 Q 177.45 212, 182.85 182.21 Q 188.24 152.41, 193.64 150.55 Q 199.03 148.69, 204.42 150.55 Q 209.82 152.41, 215.21 131.93 Q 220.61 111.45, 226 150.55 Q 231.39 189.66, 236.79 169.17 Q 242.18 148.69, 247.58 126.34 Q 252.97 104, 258.36 131.93 Q 263.76 159.86, 269.15 159.86 Q 274.55 159.86, 279.94 159.86 Q 285.33 159.86, 290.73 156.14 Q 296.12 152.41, 301.52 143.1 Q 306.91 133.79, 312.3 124.48 Q 317.7 115.17, 323.09 133.79 Q 328.48 152.41, 333.88 159.86 Q 339.27 167.31, 344.67 159.86 Q 350.06 152.41, 355.45 148.69 Q 360.85 144.97, 366.24 148.69 Q 371.64 152.41, 377.03 128.21 Q 382.42 104, 387.82 111.45 Q 393.21 118.9, 398.61 141.24 T 404 163.59 L 404 212 L 48 212 Z" fill="url(#velAreaGrad)"/>
-  <path d="M 48 163.59 Q 48 163.59, 53.39 187.79 Q 58.79 212, 64.18 208.28 Q 69.58 204.55, 74.97 200.83 Q 80.36 197.1, 85.76 197.1 Q 91.15 197.1, 96.55 200.83 Q 101.94 204.55, 107.33 208.28 Q 112.73 212, 118.12 212 Q 123.52 212, 128.91 212 Q 134.3 212, 139.7 212 Q 145.09 212, 150.48 204.55 Q 155.88 197.1, 161.27 200.83 Q 166.67 204.55, 172.06 208.28 Q 177.45 212, 182.85 182.21 Q 188.24 152.41, 193.64 150.55 Q 199.03 148.69, 204.42 150.55 Q 209.82 152.41, 215.21 131.93 Q 220.61 111.45, 226 150.55 Q 231.39 189.66, 236.79 169.17 Q 242.18 148.69, 247.58 126.34 Q 252.97 104, 258.36 131.93 Q 263.76 159.86, 269.15 159.86 Q 274.55 159.86, 279.94 159.86 Q 285.33 159.86, 290.73 156.14 Q 296.12 152.41, 301.52 143.1 Q 306.91 133.79, 312.3 124.48 Q 317.7 115.17, 323.09 133.79 Q 328.48 152.41, 333.88 159.86 Q 339.27 167.31, 344.67 159.86 Q 350.06 152.41, 355.45 148.69 Q 360.85 144.97, 366.24 148.69 Q 371.64 152.41, 377.03 128.21 Q 382.42 104, 387.82 111.45 Q 393.21 118.9, 398.61 141.24 T 404 163.59" fill="none" stroke="url(#velLineGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 38 134.34 Q 38 134.34, 45.76 153.17 Q 53.52 172, 61.27 169.1 Q 69.03 166.21, 76.79 163.31 Q 84.55 160.41, 92.3 160.41 Q 100.06 160.41, 107.82 163.31 Q 115.58 166.21, 123.33 169.1 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 166.21 Q 193.15 160.41, 200.91 163.31 Q 208.67 166.21, 216.42 169.1 Q 224.18 172, 231.94 148.83 Q 239.7 125.66, 247.45 124.21 Q 255.21 122.76, 262.97 124.21 Q 270.73 125.66, 278.48 109.72 Q 286.24 93.79, 294 124.21 Q 301.76 154.62, 309.52 138.69 Q 317.27 122.76, 325.03 105.38 Q 332.79 88, 340.55 109.72 Q 348.3 131.45, 356.06 131.45 Q 363.82 131.45, 371.58 131.45 Q 379.33 131.45, 387.09 128.55 Q 394.85 125.66, 402.61 118.41 Q 410.36 111.17, 418.12 103.93 Q 425.88 96.69, 433.64 111.17 Q 441.39 125.66, 449.15 131.45 Q 456.91 137.24, 464.67 131.45 Q 472.42 125.66, 480.18 122.76 Q 487.94 119.86, 495.7 122.76 Q 503.45 125.66, 511.21 106.83 Q 518.97 88, 526.73 93.79 Q 534.48 99.59, 542.24 116.97 T 550 134.34 L 550 172 L 38 172 Z" fill="url(#velAreaGrad)"/>
+  <path d="M 38 134.34 Q 38 134.34, 45.76 153.17 Q 53.52 172, 61.27 169.1 Q 69.03 166.21, 76.79 163.31 Q 84.55 160.41, 92.3 160.41 Q 100.06 160.41, 107.82 163.31 Q 115.58 166.21, 123.33 169.1 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 166.21 Q 193.15 160.41, 200.91 163.31 Q 208.67 166.21, 216.42 169.1 Q 224.18 172, 231.94 148.83 Q 239.7 125.66, 247.45 124.21 Q 255.21 122.76, 262.97 124.21 Q 270.73 125.66, 278.48 109.72 Q 286.24 93.79, 294 124.21 Q 301.76 154.62, 309.52 138.69 Q 317.27 122.76, 325.03 105.38 Q 332.79 88, 340.55 109.72 Q 348.3 131.45, 356.06 131.45 Q 363.82 131.45, 371.58 131.45 Q 379.33 131.45, 387.09 128.55 Q 394.85 125.66, 402.61 118.41 Q 410.36 111.17, 418.12 103.93 Q 425.88 96.69, 433.64 111.17 Q 441.39 125.66, 449.15 131.45 Q 456.91 137.24, 464.67 131.45 Q 472.42 125.66, 480.18 122.76 Q 487.94 119.86, 495.7 122.76 Q 503.45 125.66, 511.21 106.83 Q 518.97 88, 526.73 93.79 Q 534.48 99.59, 542.24 116.97 T 550 134.34" fill="none" stroke="url(#velLineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <!-- Peak Highlight -->
-  <circle cx="252.97" cy="104" r="3.5" fill="#10B981" stroke="#131F38" stroke-width="1.5"/>
-
-  <!-- Latest Week Live Indicator -->
-  <circle cx="404" cy="163.59" r="6" fill="#38BDF8" opacity="0.25">
+  <circle cx="332.79" cy="88" r="4" fill="#10B981" stroke="#162038" stroke-width="1.5"/>
+  <circle cx="550" cy="134.34" r="7" fill="#38BDF8" opacity="0.25">
     <animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.35;0.08;0.35" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.35;0.1;0.35" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="404" cy="163.59" r="3.5" fill="#38BDF8"/>
+  <circle cx="550" cy="134.34" r="3.8" fill="#38BDF8"/>
 
-  <!-- Axis Labels -->
-  <text x="48" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#64748B">34 WEEKS AGO</text>
-  <text x="404" y="232" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#64748B">LATEST</text>
+  <text x="38" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8">34 weeks ago</text>
+  <text x="550" y="188" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8">Latest week</text>
   
-  <!-- Contribution Matrix Panel -->
-  <rect x="446" y="62" width="726" height="188" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
-  <text x="466" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">34-WEEK CONTRIBUTION MATRIX</text>
-  <text x="1064" y="84" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Less</text><rect x="1072" y="75.5" width="9.5" height="9.5" rx="2.5" fill="#16223B"/><rect x="1085" y="75.5" width="9.5" height="9.5" rx="2.5" fill="#0E4B6E"/><rect x="1098" y="75.5" width="9.5" height="9.5" rx="2.5" fill="#0284C7"/><rect x="1111" y="75.5" width="9.5" height="9.5" rx="2.5" fill="#38BDF8"/><text x="1130" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">More</text>
+  <rect x="586" y="48" width="394" height="150" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
+  <text x="606" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#818CF8">ACTIVITY &amp; CORE FOCUS</text>
 
-  <!-- Month Labels (collision-free) -->
-  <text x="505" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Apr</text>
-  <text x="613" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Jun</text>
-  <text x="685" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Jul</text>
-  <text x="757" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Aug</text>
-  <text x="847" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Sep</text>
-  <text x="919" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Oct</text>
-  <text x="991" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Nov</text>
-  <text x="1081" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#94A3B8">Dec</text>
+  <text x="606" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">136</text>
+  <text x="606" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Active Days (34W)</text>
 
-  <!-- Heatmap Grid -->
-  <rect x="505" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="505" y="132" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="505" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="505" y="168" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.75s" begin="1.05s" repeatCount="indefinite"/></rect>
-  <rect x="505" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="505" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="505" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="523" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="541" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="541" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="559" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="559" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="577" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="577" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="577" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="577" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="577" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="577" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="577" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="595" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="595" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="613" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="631" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="649" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="667" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="150" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="685" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="685" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="703" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="703" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="721" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="739" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="739" y="132" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="739" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="739" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="739" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="739" y="204" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.75s" begin="0.70s" repeatCount="indefinite"/></rect>
-  <rect x="739" y="222" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="5.20s" begin="1.05s" repeatCount="indefinite"/></rect>
-  <rect x="757" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="757" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="757" y="150" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="757" y="168" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="757" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="757" y="204" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="5.20s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="757" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="775" y="114" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="775" y="132" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="775" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="775" y="168" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="775" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="775" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="775" y="222" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="793" y="114" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="2.10s" repeatCount="indefinite"/></rect>
-  <rect x="793" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="793" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="793" y="168" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="5.20s" begin="0.70s" repeatCount="indefinite"/></rect>
-  <rect x="793" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="793" y="204" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="1.40s" repeatCount="indefinite"/></rect>
-  <rect x="793" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="811" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="811" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="811" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="811" y="168" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="811" y="186" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="811" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="811" y="222" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="829" y="114" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="829" y="132" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="5.20s" begin="2.10s" repeatCount="indefinite"/></rect>
-  <rect x="829" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="829" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="829" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="829" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="829" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="847" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="847" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="847" y="150" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="1.05s" repeatCount="indefinite"/></rect>
-  <rect x="847" y="168" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.30s" begin="1.40s" repeatCount="indefinite"/></rect>
-  <rect x="847" y="186" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.75s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="847" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="847" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="865" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="883" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="901" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="186" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="919" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="919" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="186" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.75s" begin="2.10s" repeatCount="indefinite"/></rect>
-  <rect x="937" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="937" y="222" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="955" y="114" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.40s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="955" y="132" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="2.10s" repeatCount="indefinite"/></rect>
-  <rect x="955" y="150" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="955" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="955" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="955" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="955" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="186" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="973" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="973" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="991" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="991" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="150" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1009" y="168" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1009" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1027" y="114" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1027" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1027" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1027" y="168" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1027" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1027" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1027" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1045" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1045" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1045" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="1045" y="168" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1045" y="186" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1045" y="204" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1045" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1063" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1063" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1063" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="1063" y="168" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="5.20s" begin="1.75s" repeatCount="indefinite"/></rect>
-  <rect x="1063" y="186" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1063" y="204" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="0.00s" repeatCount="indefinite"/></rect>
-  <rect x="1063" y="222" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="4.30s" begin="0.35s" repeatCount="indefinite"/></rect>
-  <rect x="1081" y="114" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1081" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1081" y="150" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1081" y="168" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1081" y="186" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="0.70s" repeatCount="indefinite"/></rect>
-  <rect x="1081" y="204" width="13" height="13" rx="3" fill="#0284C7"/>
-  <rect x="1081" y="222" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1099" y="114" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1099" y="132" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1099" y="150" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="1099" y="168" width="13" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.78;1;0.78" dur="3.85s" begin="1.40s" repeatCount="indefinite"/></rect>
-  <rect x="1099" y="186" width="13" height="13" rx="3" fill="#0E4B6E"/>
-  <rect x="1099" y="204" width="13" height="13" rx="3" fill="#16223B"/>
-  <rect x="1099" y="222" width="13" height="13" rx="3" fill="#16223B"/>
+  <text x="734" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">29</text>
+  <text x="734" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Peak Weekly Output</text>
+
+  <text x="862" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">28 / 34</text>
+  <text x="862" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Active Weeks</text>
+
+  <line x1="606" y1="136" x2="962" y2="136" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="610" cy="156" r="3.5" fill="#38BDF8"/><text x="620" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Flutter &amp; Dart</text><circle cx="792" cy="156" r="3.5" fill="#818CF8"/><text x="802" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Clean Arch &amp; BLoC</text><circle cx="610" cy="178" r="3.5" fill="#10B981"/><text x="620" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Firebase &amp; REST</text><circle cx="792" cy="178" r="3.5" fill="#F59E0B"/><text x="802" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">ESP32 &amp; IoT</text>
 </g>
 
-<rect x="0.75" y="0.75" width="1198.5" height="274.5" rx="16" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+<rect x="0.75" y="0.75" width="998.5" height="214.5" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2"/>
 </svg>
