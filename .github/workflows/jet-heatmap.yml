@@ -25,6 +25,7 @@ jobs:
         env:
           GH_USERNAME: ${{ github.repository_owner }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTPUT_DIR: dist
           OUTPUT_PATH: dist/github-jet.svg
         run: node generate.mjs
 
@@ -32,4 +33,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: update jet heatmap SVG"
-          file_pattern: dist/github-jet.svg
+          file_pattern: dist/*.svg
