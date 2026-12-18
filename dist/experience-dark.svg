@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-label="Professional Engineering Experience">
+<defs>
+  <linearGradient id="ebg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#060B16"/>
+    <stop offset="100%" stop-color="#0B1324"/>
+  </linearGradient>
+  <style>
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; fill: #94A3B8; }
+    .hdr-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10px; fill: #64748B; }
+    .org { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 800; letter-spacing: 0.6px; }
+    .period { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.5px; fill: #64748B; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+    .impact { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #CBD5E1; }
+    .verified { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 8.5px; letter-spacing: 0.8px; fill: #64748B; }
+  </style>
+</defs>
+
+<rect x="0.75" y="0.75" width="1198.5" height="194.5" rx="16" fill="url(#ebg)" stroke="#1E293B" stroke-width="1.2"/>
+<text x="26" y="32" class="hdr">EXPERIENCE TIMELINE // FLUTTER &amp; SOFTWARE ENGINEERING</text>
+<text x="1174" y="32" text-anchor="end" class="hdr-sub">5+ FLUTTER APPS · 30+ SCREENS SHIPPED</text>
+
+  <g>
+    <rect x="24" y="52" width="276" height="122" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="40" y="52" width="54" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="42" y="77" class="org" fill="#38BDF8">DEPI</text>
+    <text x="282" y="77" text-anchor="end" class="period">Jul 2026 – Present</text>
+    <text x="42" y="106" class="role">Flutter Developer Intern</text>
+    <text x="42" y="132" class="impact">Clean Arch · BLoC · REST · Firebase</text>
+    <line x1="42" y1="150" x2="282" y2="150" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="48" cy="162" r="2.5" fill="#38BDF8"/>
+    <text x="58" y="165.5" class="verified">VERIFIED ON EBRAMWAGDY.ONLINE</text>
+  </g>
+  <g>
+    <rect x="318" y="52" width="276" height="122" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="334" y="52" width="54" height="3" rx="1.5" fill="#818CF8"/>
+    <text x="336" y="77" class="org" fill="#818CF8">Simplife EG</text>
+    <text x="576" y="77" text-anchor="end" class="period">Jul 2025 – Aug 2026</text>
+    <text x="336" y="106" class="role">Flutter Developer Trainee</text>
+    <text x="336" y="132" class="impact">5+ Apps · 30+ Screens · -30% Load</text>
+    <line x1="336" y1="150" x2="576" y2="150" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="342" cy="162" r="2.5" fill="#818CF8"/>
+    <text x="352" y="165.5" class="verified">VERIFIED ON EBRAMWAGDY.ONLINE</text>
+  </g>
+  <g>
+    <rect x="612" y="52" width="276" height="122" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="628" y="52" width="54" height="3" rx="1.5" fill="#10B981"/>
+    <text x="630" y="77" class="org" fill="#10B981">iCareer</text>
+    <text x="870" y="77" text-anchor="end" class="period">Aug 2026</text>
+    <text x="630" y="106" class="role">Software Engineer Intern</text>
+    <text x="630" y="132" class="impact">Agile/Jira · RCA · PR Reviews</text>
+    <line x1="630" y1="150" x2="870" y2="150" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="636" cy="162" r="2.5" fill="#10B981"/>
+    <text x="646" y="165.5" class="verified">VERIFIED ON EBRAMWAGDY.ONLINE</text>
+  </g>
+  <g>
+    <rect x="906" y="52" width="276" height="122" rx="12" fill="#131F38" stroke="#1E293B" stroke-width="1"/>
+    <rect x="922" y="52" width="54" height="3" rx="1.5" fill="#06B6D4"/>
+    <text x="924" y="77" class="org" fill="#06B6D4">Pharoxon</text>
+    <text x="1164" y="77" text-anchor="end" class="period">Aug 2024 – May 2025</text>
+    <text x="924" y="106" class="role">Software Developer</text>
+    <text x="924" y="132" class="impact">IoT Firmware · Alexa/Google · +25% RF</text>
+    <line x1="924" y1="150" x2="1164" y2="150" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="930" cy="162" r="2.5" fill="#06B6D4"/>
+    <text x="940" y="165.5" class="verified">VERIFIED ON EBRAMWAGDY.ONLINE</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="196" height="42" viewBox="0 0 196 42" role="img" aria-label="ebramwagdy.online">
-  <rect x="0.75" y="0.75" width="194.5" height="40.5" rx="10" fill="#131D35" stroke="#1E293B" stroke-width="1.2"/>
-  <rect x="0.75" y="10" width="3" height="22" rx="1.5" fill="#22D3EE"/>
-  <circle cx="24" cy="21" r="7" fill="none" stroke="#22D3EE" stroke-width="1.6"/><ellipse cx="24" cy="21" rx="3.2" ry="7" fill="none" stroke="#22D3EE" stroke-width="1.3"/><line x1="17" y1="21" x2="31" y2="21" stroke="#22D3EE" stroke-width="1.3"/>
+  <rect x="0.75" y="0.75" width="194.5" height="40.5" rx="10" fill="#131F38" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="0.75" y="10" width="3" height="22" rx="1.5" fill="#38BDF8"/>
+  <circle cx="24" cy="21" r="7" fill="none" stroke="#38BDF8" stroke-width="1.6"/><ellipse cx="24" cy="21" rx="3.2" ry="7" fill="none" stroke="#38BDF8" stroke-width="1.3"/><line x1="17" y1="21" x2="31" y2="21" stroke="#38BDF8" stroke-width="1.3"/>
   <text x="42" y="25.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">ebramwagdy.online</text>
 </svg>

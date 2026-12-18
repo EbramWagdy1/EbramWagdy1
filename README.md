@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/light.svg" />
-    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dark.svg" alt="Ebram Wagdy Samy — Silicon to Screen Engineering Profile" width="100%" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dark.svg" alt="Ebram Wagdy Samy — Flutter Mobile Developer Profile" width="100%" />
   </picture>
 </a>
 
@@ -46,7 +46,23 @@
 
 <br />
 
-### Selected Systems
+### Flutter Engineering & Experience
+
+<div align="center">
+
+<a href="https://ebramwagdy.online" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/experience-light.svg" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/experience-dark.svg" alt="Flutter & Software Engineering Experience Timeline" width="100%" />
+  </picture>
+</a>
+
+</div>
+
+<br />
+
+### Featured Flutter & Product Work
 
 <div align="center">
 
@@ -54,36 +70,40 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-growiq-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-growiq-light.svg" />
-    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-growiq-dark.svg" alt="GrowIQ — Smart Greenhouse & AI Agronomy Platform" width="32%" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-growiq-dark.svg" alt="GrowIQ — Flutter Smart Greenhouse & AI Agronomy App" width="32%" />
   </picture>
 </a>
 <a href="https://ebramwagdy.online" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-lynko-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-lynko-light.svg" />
-    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-lynko-dark.svg" alt="Lynko Pro — Smart NFC Digital Identity App" width="32%" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-lynko-dark.svg" alt="Lynko Pro — Flutter Smart NFC Digital Identity App" width="32%" />
   </picture>
 </a>
 <a href="https://ebramwagdy.online" target="_blank" rel="noopener noreferrer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-pharoxon-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-pharoxon-light.svg" />
-    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-pharoxon-dark.svg" alt="Pharoxon 4CH Switch — WiFi + RF IoT Relay Firmware" width="32%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-flutterhub-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-flutterhub-light.svg" />
+    <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/card-flutterhub-dark.svg" alt="Flutter Hub — Developer Social Platform" width="32%" />
   </picture>
 </a>
 
 </div>
 
+<p align="center">
+  <sub>Also featured on <a href="https://ebramwagdy.online"><b>ebramwagdy.online</b></a>: <b>DevMock</b> (Rust mock REST API engine for mobile prototyping) · <b>Golden Smash</b> (Mobile UX case study) · <b>Pharoxon 4CH</b> (IoT firmware)</sub>
+</p>
+
 <br />
 
-### Architecture & Telemetry
+### Stack & Activity Telemetry
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/stack-light.svg" />
-  <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/stack-dark.svg" alt="System Architecture — Core Engineering Stack" width="100%" />
+  <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/stack-dark.svg" alt="Flutter Stack — Core Architecture & Tooling" width="100%" />
 </picture>
 
 <br /><br />
@@ -91,7 +111,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/github-jet-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/github-jet-light.svg" />
-  <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/github-jet-dark.svg" alt="GitHub Contribution Telemetry" width="100%" />
+  <img src="https://raw.githubusercontent.com/EbramWagdy1/EbramWagdy1/main/dist/github-jet-dark.svg" alt="GitHub Commit Velocity & Contribution Matrix" width="100%" />
 </picture>
 
 </div>
@@ -99,5 +119,5 @@
 <br />
 
 <div align="center">
-  <sub><b>Ebram Wagdy Samy</b> · Cairo, Egypt · Building at the intersection of Mobile Architecture &amp; Embedded IoT · <a href="mailto:wagdyebram78@gmail.com">Let's build together</a></sub>
+  <sub><b>Ebram Wagdy Samy</b> · Flutter Mobile Developer · Cairo, Egypt · <a href="https://ebramwagdy.online">ebramwagdy.online</a> · <a href="mailto:wagdyebram78@gmail.com">Let's build together</a></sub>
 </div>
