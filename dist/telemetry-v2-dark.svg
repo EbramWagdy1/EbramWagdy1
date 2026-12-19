@@ -20,44 +20,44 @@
 <g clip-path="url(#cardClip)">
   <rect width="1000" height="216" fill="url(#bgGrad)"/>
   <text x="22" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#94A3B8">ENGINEERING TELEMETRY</text>
-  <text x="978" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#38BDF8">136 ACTIVE DAYS  ·  29 PEAK / WK</text>
+  <text x="978" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#38BDF8">137 ACTIVE DAYS  ·  41 PEAK / WK</text>
 
   
   <rect x="20" y="48" width="548" height="150" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
   <text x="38" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">34-WEEK COMMIT VELOCITY</text>
-  <text x="550" y="70" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">Avg 12.0 / wk</text>
+  <text x="550" y="70" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#94A3B8">Avg 11.9 / wk</text>
 
   <line x1="38" y1="88" x2="550" y2="88" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
-  <line x1="38" y1="137.24" x2="550" y2="137.24" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"/>
+  <line x1="38" y1="147.62" x2="550" y2="147.62" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"/>
   <line x1="38" y1="172" x2="550" y2="172" stroke="#1E293B" stroke-width="1"/>
 
-  <path d="M 38 134.34 Q 38 134.34, 45.76 153.17 Q 53.52 172, 61.27 169.1 Q 69.03 166.21, 76.79 163.31 Q 84.55 160.41, 92.3 160.41 Q 100.06 160.41, 107.82 163.31 Q 115.58 166.21, 123.33 169.1 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 166.21 Q 193.15 160.41, 200.91 163.31 Q 208.67 166.21, 216.42 169.1 Q 224.18 172, 231.94 148.83 Q 239.7 125.66, 247.45 124.21 Q 255.21 122.76, 262.97 124.21 Q 270.73 125.66, 278.48 109.72 Q 286.24 93.79, 294 124.21 Q 301.76 154.62, 309.52 138.69 Q 317.27 122.76, 325.03 105.38 Q 332.79 88, 340.55 109.72 Q 348.3 131.45, 356.06 131.45 Q 363.82 131.45, 371.58 131.45 Q 379.33 131.45, 387.09 128.55 Q 394.85 125.66, 402.61 118.41 Q 410.36 111.17, 418.12 103.93 Q 425.88 96.69, 433.64 111.17 Q 441.39 125.66, 449.15 131.45 Q 456.91 137.24, 464.67 131.45 Q 472.42 125.66, 480.18 122.76 Q 487.94 119.86, 495.7 122.76 Q 503.45 125.66, 511.21 106.83 Q 518.97 88, 526.73 93.79 Q 534.48 99.59, 542.24 116.97 T 550 134.34 L 550 172 L 38 172 Z" fill="url(#velAreaGrad)"/>
-  <path d="M 38 134.34 Q 38 134.34, 45.76 153.17 Q 53.52 172, 61.27 169.1 Q 69.03 166.21, 76.79 163.31 Q 84.55 160.41, 92.3 160.41 Q 100.06 160.41, 107.82 163.31 Q 115.58 166.21, 123.33 169.1 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 166.21 Q 193.15 160.41, 200.91 163.31 Q 208.67 166.21, 216.42 169.1 Q 224.18 172, 231.94 148.83 Q 239.7 125.66, 247.45 124.21 Q 255.21 122.76, 262.97 124.21 Q 270.73 125.66, 278.48 109.72 Q 286.24 93.79, 294 124.21 Q 301.76 154.62, 309.52 138.69 Q 317.27 122.76, 325.03 105.38 Q 332.79 88, 340.55 109.72 Q 348.3 131.45, 356.06 131.45 Q 363.82 131.45, 371.58 131.45 Q 379.33 131.45, 387.09 128.55 Q 394.85 125.66, 402.61 118.41 Q 410.36 111.17, 418.12 103.93 Q 425.88 96.69, 433.64 111.17 Q 441.39 125.66, 449.15 131.45 Q 456.91 137.24, 464.67 131.45 Q 472.42 125.66, 480.18 122.76 Q 487.94 119.86, 495.7 122.76 Q 503.45 125.66, 511.21 106.83 Q 518.97 88, 526.73 93.79 Q 534.48 99.59, 542.24 116.97 T 550 134.34" fill="none" stroke="url(#velLineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 38 133.07 Q 38 133.07, 45.76 152.54 Q 53.52 172, 61.27 169.95 Q 69.03 167.9, 76.79 166.88 Q 84.55 165.85, 92.3 165.85 Q 100.06 165.85, 107.82 167.9 Q 115.58 169.95, 123.33 170.98 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 168.93 Q 193.15 165.85, 200.91 167.9 Q 208.67 169.95, 216.42 170.98 Q 224.18 172, 231.94 134.1 Q 239.7 96.2, 247.45 120.78 Q 255.21 145.37, 262.97 143.32 Q 270.73 141.27, 278.48 114.63 Q 286.24 88, 294 126.93 Q 301.76 165.85, 309.52 151.51 Q 317.27 137.17, 325.03 122.83 Q 332.79 108.49, 340.55 132.05 Q 348.3 155.61, 356.06 156.63 Q 363.82 157.66, 371.58 157.66 Q 379.33 157.66, 387.09 151.51 Q 394.85 145.37, 402.61 139.22 Q 410.36 133.07, 418.12 121.8 Q 425.88 110.54, 433.64 131.02 Q 441.39 151.51, 449.15 155.61 Q 456.91 159.71, 464.67 155.61 Q 472.42 151.51, 480.18 148.44 Q 487.94 145.37, 495.7 145.37 Q 503.45 145.37, 511.21 119.76 Q 518.97 94.15, 526.73 106.44 Q 534.48 118.73, 542.24 127.95 T 550 137.17 L 550 172 L 38 172 Z" fill="url(#velAreaGrad)"/>
+  <path d="M 38 133.07 Q 38 133.07, 45.76 152.54 Q 53.52 172, 61.27 169.95 Q 69.03 167.9, 76.79 166.88 Q 84.55 165.85, 92.3 165.85 Q 100.06 165.85, 107.82 167.9 Q 115.58 169.95, 123.33 170.98 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 172 Q 177.64 172, 185.39 168.93 Q 193.15 165.85, 200.91 167.9 Q 208.67 169.95, 216.42 170.98 Q 224.18 172, 231.94 134.1 Q 239.7 96.2, 247.45 120.78 Q 255.21 145.37, 262.97 143.32 Q 270.73 141.27, 278.48 114.63 Q 286.24 88, 294 126.93 Q 301.76 165.85, 309.52 151.51 Q 317.27 137.17, 325.03 122.83 Q 332.79 108.49, 340.55 132.05 Q 348.3 155.61, 356.06 156.63 Q 363.82 157.66, 371.58 157.66 Q 379.33 157.66, 387.09 151.51 Q 394.85 145.37, 402.61 139.22 Q 410.36 133.07, 418.12 121.8 Q 425.88 110.54, 433.64 131.02 Q 441.39 151.51, 449.15 155.61 Q 456.91 159.71, 464.67 155.61 Q 472.42 151.51, 480.18 148.44 Q 487.94 145.37, 495.7 145.37 Q 503.45 145.37, 511.21 119.76 Q 518.97 94.15, 526.73 106.44 Q 534.48 118.73, 542.24 127.95 T 550 137.17" fill="none" stroke="url(#velLineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <circle cx="332.79" cy="88" r="4" fill="#10B981" stroke="#162038" stroke-width="1.5"/>
-  <circle cx="550" cy="134.34" r="7" fill="#38BDF8" opacity="0.25">
+  <circle cx="286.24" cy="88" r="4" fill="#10B981" stroke="#162038" stroke-width="1.5"/>
+  <circle cx="550" cy="137.17" r="7" fill="#38BDF8" opacity="0.25">
     <animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.35;0.1;0.35" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="550" cy="134.34" r="3.8" fill="#38BDF8"/>
+  <circle cx="550" cy="137.17" r="3.8" fill="#38BDF8"/>
 
   <text x="38" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8">34 weeks ago</text>
   <text x="550" y="188" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#94A3B8">Latest week</text>
   
   <rect x="586" y="48" width="394" height="150" rx="11" fill="#162038" stroke="#1E293B" stroke-width="1"/>
-  <text x="606" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#818CF8">ACTIVITY &amp; CORE FOCUS</text>
+  <text x="606" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#818CF8">GITHUB SNAPSHOT &amp; LANGUAGES</text>
 
-  <text x="606" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">136</text>
-  <text x="606" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Active Days (34W)</text>
+  <text x="606" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">686</text>
+  <text x="606" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Contributions (1Y)</text>
 
-  <text x="734" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">29</text>
-  <text x="734" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Peak Weekly Output</text>
+  <text x="734" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">326</text>
+  <text x="734" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Commits + PRs</text>
 
-  <text x="862" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">28 / 34</text>
-  <text x="862" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Active Weeks</text>
+  <text x="862" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">33</text>
+  <text x="862" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Public Repos</text>
 
-  <line x1="606" y1="136" x2="962" y2="136" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="610" cy="156" r="3.5" fill="#38BDF8"/><text x="620" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Flutter &amp; Dart</text><circle cx="792" cy="156" r="3.5" fill="#818CF8"/><text x="802" y="160" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Clean Arch &amp; BLoC</text><circle cx="610" cy="178" r="3.5" fill="#10B981"/><text x="620" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Firebase &amp; REST</text><circle cx="792" cy="178" r="3.5" fill="#F59E0B"/><text x="802" y="182" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">ESP32 &amp; IoT</text>
+  <rect x="606" y="140" width="147.89" height="8" rx="3" fill="#00B4AB"/><rect x="755.89" y="140" width="106.67" height="8" rx="3" fill="#f34b7d"/><rect x="864.57" y="140" width="84.19" height="8" rx="3" fill="#DA3434"/><rect x="950.76" y="140" width="9.24" height="8" rx="3" fill="#e34c26"/>
+  <circle cx="610" cy="162" r="3.5" fill="#00B4AB"/><text x="620" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Dart <tspan fill="#94A3B8">40%</tspan></text><circle cx="792" cy="162" r="3.5" fill="#f34b7d"/><text x="802" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">C++ <tspan fill="#94A3B8">29%</tspan></text><circle cx="610" cy="181" r="3.5" fill="#DA3434"/><text x="620" y="185" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">CMake <tspan fill="#94A3B8">23%</tspan></text><circle cx="792" cy="181" r="3.5" fill="#e34c26"/><text x="802" y="185" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">HTML <tspan fill="#94A3B8">3%</tspan></text>
 </g>
 
 <rect x="0.75" y="0.75" width="998.5" height="214.5" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2"/>
