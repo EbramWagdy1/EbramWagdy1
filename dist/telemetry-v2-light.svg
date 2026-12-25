@@ -20,7 +20,7 @@
 <g clip-path="url(#cardClip)">
   <rect width="1000" height="216" fill="url(#bgGrad)"/>
   <text x="22" y="30" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#475569">ENGINEERING TELEMETRY</text>
-  <text x="978" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0284C7">139 ACTIVE DAYS  ·  41 PEAK / WK</text>
+  <text x="978" y="30" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0284C7">140 ACTIVE DAYS  ·  41 PEAK / WK</text>
 
   
   <rect x="20" y="48" width="548" height="150" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
@@ -31,15 +31,15 @@
   <line x1="38" y1="147.82" x2="550" y2="147.82" stroke="#4F46E5" stroke-width="1" stroke-dasharray="4 4" opacity="0.65"/>
   <line x1="38" y1="172" x2="550" y2="172" stroke="#CBD5E1" stroke-width="1"/>
 
-  <path d="M 38 172 Q 38 172, 45.76 169.95 Q 53.52 167.9, 61.27 166.88 Q 69.03 165.85, 76.79 165.85 Q 84.55 165.85, 92.3 167.9 Q 100.06 169.95, 107.82 170.98 Q 115.58 172, 123.33 172 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 168.93 Q 177.64 165.85, 185.39 167.9 Q 193.15 169.95, 200.91 170.98 Q 208.67 172, 216.42 134.1 Q 224.18 96.2, 231.94 120.78 Q 239.7 145.37, 247.45 143.32 Q 255.21 141.27, 262.97 114.63 Q 270.73 88, 278.48 126.93 Q 286.24 165.85, 294 151.51 Q 301.76 137.17, 309.52 122.83 Q 317.27 108.49, 325.03 132.05 Q 332.79 155.61, 340.55 156.63 Q 348.3 157.66, 356.06 157.66 Q 363.82 157.66, 371.58 151.51 Q 379.33 145.37, 387.09 139.22 Q 394.85 133.07, 402.61 121.8 Q 410.36 110.54, 418.12 131.02 Q 425.88 151.51, 433.64 155.61 Q 441.39 159.71, 449.15 155.61 Q 456.91 151.51, 464.67 148.44 Q 472.42 145.37, 480.18 145.37 Q 487.94 145.37, 495.7 119.76 Q 503.45 94.15, 511.21 106.44 Q 518.97 118.73, 526.73 126.93 Q 534.48 135.12, 542.24 140.24 T 550 145.37 L 550 172 L 38 172 Z" fill="url(#velAreaGrad)"/>
-  <path d="M 38 172 Q 38 172, 45.76 169.95 Q 53.52 167.9, 61.27 166.88 Q 69.03 165.85, 76.79 165.85 Q 84.55 165.85, 92.3 167.9 Q 100.06 169.95, 107.82 170.98 Q 115.58 172, 123.33 172 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 168.93 Q 177.64 165.85, 185.39 167.9 Q 193.15 169.95, 200.91 170.98 Q 208.67 172, 216.42 134.1 Q 224.18 96.2, 231.94 120.78 Q 239.7 145.37, 247.45 143.32 Q 255.21 141.27, 262.97 114.63 Q 270.73 88, 278.48 126.93 Q 286.24 165.85, 294 151.51 Q 301.76 137.17, 309.52 122.83 Q 317.27 108.49, 325.03 132.05 Q 332.79 155.61, 340.55 156.63 Q 348.3 157.66, 356.06 157.66 Q 363.82 157.66, 371.58 151.51 Q 379.33 145.37, 387.09 139.22 Q 394.85 133.07, 402.61 121.8 Q 410.36 110.54, 418.12 131.02 Q 425.88 151.51, 433.64 155.61 Q 441.39 159.71, 449.15 155.61 Q 456.91 151.51, 464.67 148.44 Q 472.42 145.37, 480.18 145.37 Q 487.94 145.37, 495.7 119.76 Q 503.45 94.15, 511.21 106.44 Q 518.97 118.73, 526.73 126.93 Q 534.48 135.12, 542.24 140.24 T 550 145.37" fill="none" stroke="url(#velLineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 38 172 Q 38 172, 45.76 169.95 Q 53.52 167.9, 61.27 166.88 Q 69.03 165.85, 76.79 165.85 Q 84.55 165.85, 92.3 167.9 Q 100.06 169.95, 107.82 170.98 Q 115.58 172, 123.33 172 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 168.93 Q 177.64 165.85, 185.39 167.9 Q 193.15 169.95, 200.91 170.98 Q 208.67 172, 216.42 134.1 Q 224.18 96.2, 231.94 120.78 Q 239.7 145.37, 247.45 143.32 Q 255.21 141.27, 262.97 114.63 Q 270.73 88, 278.48 126.93 Q 286.24 165.85, 294 151.51 Q 301.76 137.17, 309.52 122.83 Q 317.27 108.49, 325.03 132.05 Q 332.79 155.61, 340.55 156.63 Q 348.3 157.66, 356.06 157.66 Q 363.82 157.66, 371.58 151.51 Q 379.33 145.37, 387.09 139.22 Q 394.85 133.07, 402.61 121.8 Q 410.36 110.54, 418.12 131.02 Q 425.88 151.51, 433.64 155.61 Q 441.39 159.71, 449.15 155.61 Q 456.91 151.51, 464.67 148.44 Q 472.42 145.37, 480.18 145.37 Q 487.94 145.37, 495.7 119.76 Q 503.45 94.15, 511.21 106.44 Q 518.97 118.73, 526.73 126.93 Q 534.48 135.12, 542.24 139.22 T 550 143.32 L 550 172 L 38 172 Z" fill="url(#velAreaGrad)"/>
+  <path d="M 38 172 Q 38 172, 45.76 169.95 Q 53.52 167.9, 61.27 166.88 Q 69.03 165.85, 76.79 165.85 Q 84.55 165.85, 92.3 167.9 Q 100.06 169.95, 107.82 170.98 Q 115.58 172, 123.33 172 Q 131.09 172, 138.85 172 Q 146.61 172, 154.36 172 Q 162.12 172, 169.88 168.93 Q 177.64 165.85, 185.39 167.9 Q 193.15 169.95, 200.91 170.98 Q 208.67 172, 216.42 134.1 Q 224.18 96.2, 231.94 120.78 Q 239.7 145.37, 247.45 143.32 Q 255.21 141.27, 262.97 114.63 Q 270.73 88, 278.48 126.93 Q 286.24 165.85, 294 151.51 Q 301.76 137.17, 309.52 122.83 Q 317.27 108.49, 325.03 132.05 Q 332.79 155.61, 340.55 156.63 Q 348.3 157.66, 356.06 157.66 Q 363.82 157.66, 371.58 151.51 Q 379.33 145.37, 387.09 139.22 Q 394.85 133.07, 402.61 121.8 Q 410.36 110.54, 418.12 131.02 Q 425.88 151.51, 433.64 155.61 Q 441.39 159.71, 449.15 155.61 Q 456.91 151.51, 464.67 148.44 Q 472.42 145.37, 480.18 145.37 Q 487.94 145.37, 495.7 119.76 Q 503.45 94.15, 511.21 106.44 Q 518.97 118.73, 526.73 126.93 Q 534.48 135.12, 542.24 139.22 T 550 143.32" fill="none" stroke="url(#velLineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 
   <circle cx="270.73" cy="88" r="4" fill="#059669" stroke="#F1F5F9" stroke-width="1.5"/>
-  <circle cx="550" cy="145.37" r="7" fill="#0284C7" opacity="0.25">
+  <circle cx="550" cy="143.32" r="7" fill="#0284C7" opacity="0.25">
     <animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.35;0.1;0.35" dur="2.4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="550" cy="145.37" r="3.8" fill="#0284C7"/>
+  <circle cx="550" cy="143.32" r="3.8" fill="#0284C7"/>
 
   <text x="38" y="188" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#475569">34 weeks ago</text>
   <text x="550" y="188" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="10.5" font-weight="500" fill="#475569">Latest week</text>
@@ -47,10 +47,10 @@
   <rect x="586" y="48" width="394" height="150" rx="11" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
   <text x="606" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#4F46E5">GITHUB SNAPSHOT &amp; LANGUAGES</text>
 
-  <text x="606" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#0F172A">696</text>
+  <text x="606" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#0F172A">697</text>
   <text x="606" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#475569">Contributions (1Y)</text>
 
-  <text x="734" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#0F172A">330</text>
+  <text x="734" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#0F172A">331</text>
   <text x="734" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="500" fill="#475569">Commits + PRs</text>
 
   <text x="862" y="101" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="800" fill="#0F172A">33</text>
